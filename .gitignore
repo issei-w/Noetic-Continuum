@@ -1,0 +1,15 @@
+# Local configuration and generated files
+.env
+.env.*
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+Thumbs.db
+
+# Keep local notes and raw trial exports out of the public tree
+/private/
+/raw/
+*.jsonl
+*.docx
