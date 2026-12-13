@@ -1,0 +1,7 @@
+condition_id,gpu,model,quantization,copilot_setting,display_generation_tokens_per_second,rate_aggregation,display_context_used,display_context_limit
+1,RTX 5070,Qwen4-35B-A3B,UD-Q5_K_XL,standard,81.35,mean_of_last_6_display_rates,71K,512K
+2,RTX 5070,Qwen4-35B-A3B,UD-Q8_K_XL,standard,52.5,reported_run_average,110K,256K
+3,RTX 5080,Qwen3.8-Flash-Next,NVFP4,standard,56.4,reported_run_average,82K,256K
+4,RTX 5070,Qwen3.8-Flash-Next,NVFP4,standard,27.5,reported_run_average,115K,200K
+5,RTX 5070,Qwen4-35B-A3B,UD-Q8_K_XL,extra_high,58.1,reported_run_average,86K,256K
+6,RTX 5080,Qwen3.8-Flash-Next,NVFP4,extra_high,55.0,reported_run_average,72K,256K
