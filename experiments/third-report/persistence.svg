@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="470" viewBox="0 0 920 470" role="img" aria-labelledby="title desc">
+<title id="title">備蓄順位の相関は、起点を変えても短い間隔で高い</title>
+<desc id="desc">第50ラウンドを起点にした値と、可能な全起点の平均を比較。10ラウンド間隔で前者は−0.080、後者は0.005。50間隔では起点が一つになる。</desc>
+<rect width="920" height="470" rx="15" fill="#f5f8fa"/>
+<g font-family="'Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" fill="#173550" font-size="16">
+<text x="36" y="47" font-size="25" font-weight="700">第50ラウンド以外から測っても、順位は残るか</text>
+<text x="36" y="80">備蓄の順位相関　｜　供給回復なし・均等化なし　｜　24個体、30シード平均</text>
+<line x1="40" y1="112" x2="85" y2="112" stroke="#006e63" stroke-width="4"/>
+<text x="96" y="118" font-weight="600">可能な全起点の平均</text>
+<line x1="310" y1="112" x2="355" y2="112" stroke="#a64a15" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="366" y="118">第50ラウンドを起点に固定</text>
+<line x1="74" x2="864" y1="390" y2="390" stroke="#d1dee5"/><text x="61" y="395" text-anchor="end">-0.1</text>
+<line x1="74" x2="864" y1="350" y2="350" stroke="#758b9c"/><text x="61" y="355" text-anchor="end">0.0</text>
+<line x1="74" x2="864" y1="310" y2="310" stroke="#d1dee5"/><text x="61" y="315" text-anchor="end">0.1</text>
+<line x1="74" x2="864" y1="269" y2="269" stroke="#d1dee5"/><text x="61" y="274" text-anchor="end">0.2</text>
+<line x1="74" x2="864" y1="229" y2="229" stroke="#d1dee5"/><text x="61" y="234" text-anchor="end">0.3</text>
+<line x1="74" x2="864" y1="188" y2="188" stroke="#d1dee5"/><text x="61" y="193" text-anchor="end">0.4</text>
+<line x1="74" x2="864" y1="148" y2="148" stroke="#d1dee5"/><text x="61" y="153" text-anchor="end">0.5</text>
+<text x="90" y="419" text-anchor="middle">1</text>
+<text x="153" y="419" text-anchor="middle">5</text>
+<text x="232" y="419" text-anchor="middle">10</text>
+<text x="311" y="419" text-anchor="middle">15</text>
+<text x="390" y="419" text-anchor="middle">20</text>
+<text x="469" y="419" text-anchor="middle">25</text>
+<text x="548" y="419" text-anchor="middle">30</text>
+<text x="627" y="419" text-anchor="middle">35</text>
+<text x="706" y="419" text-anchor="middle">40</text>
+<text x="785" y="419" text-anchor="middle">45</text>
+<text x="864" y="419" text-anchor="middle">50</text>
+<polyline fill="none" stroke-linejoin="round" stroke="#a64a15" stroke-dasharray="6 4" stroke-width="2.5" points="90,155 106,220 121,246 137,260 153,299 169,314 185,301 200,338 216,357 232,382 248,389 264,359 279,350 295,348 311,364 327,347 343,350 358,390 374,377 390,348 406,380 422,364 437,359 453,355 469,354 485,343 501,350 516,367 532,353 548,340 564,343 580,354 595,349 611,350 627,348 643,331 659,315 674,322 690,315 706,334 722,353 738,326 753,331 769,340 785,345 801,341 817,332 832,335 848,330 864,318"/>
+<polyline fill="none" stroke-linejoin="round" stroke="#006e63" stroke-width="4" points="90,153 106,235 121,272 137,294 153,311 169,324 185,337 200,344 216,347 232,348 248,349 264,346 279,348 295,347 311,348 327,349 343,349 358,352 374,350 390,346 406,350 422,349 437,349 453,349 469,354 485,354 501,353 516,353 532,351 548,351 564,348 580,348 595,352 611,347 627,350 643,352 659,353 674,355 690,357 706,357 722,362 738,349 753,347 769,353 785,352 801,344 817,344 832,335 848,320 864,318"/>
+<text x="471" y="452" text-anchor="middle">観測間隔（ラウンド）</text>
+</g>
+</svg>

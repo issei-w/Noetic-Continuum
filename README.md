@@ -4,6 +4,14 @@
 
 What should we record so that people and AI can revisit earlier decisions? This independent study explores how two people can agree on an answer yet understand a rule differently. The first report presents a [thought experiment](examples/README.md) and [three pilot studies](experiments/README.md) on evidence, reasoning and revision. The full text is in Japanese.
 
+## 第3回研究報告　指標が改善したとき、何が改善したのか
+
+交換相手を増やすと、必要な財がそろいやすくなり、手元に残る備蓄の偏りは大きくなった。AIに別のセッションで答えさせると、正しく数えた項目は増えたが、正しい案を選んだ課題は減った。
+
+何をもって「改善」と呼ぶのか。12月のまとめでは、同じ個体や同じ設問を追い、合計だけでは見えなかった変化を調べた。
+
+[第3回を読む　人工社会とAIの判断を横断する六つの考察 →](experiments/third-report/README.md)
+
 ## 第2回研究報告　同じ数字から、何が分かるか
 
 備蓄の偏りが大きければ、同じ個体が上位に残るのか。全員分の財があれば、全員に届くのか。そしてAIが「30組中30組で仮説を支持」と答えたとき、どの実験を見ていたのか。

@@ -9,6 +9,14 @@
 - [「回復後の25ラウンド」はいつから数えるか](recovery-window/README.md) ／ 判断継承、集計期間、30シードの不足件数
 - [生成速度だけで文書要約の実用性を測れるか](local-llm-comparison/README.md) ／ Qwen4とQwen3.8の利用記録、6構成・24リクエストの測定値
 
+## 第3回研究報告の再集計
+
+[指標が改善したとき、何が改善したのか](third-report/README.md) ／ 既存試行を対応付けて、平均や合計からは読めない変化を調べた。リポジトリのルートで次を実行すると、起点別の比較と、初稿から正誤が変わった設問まで確認できる。Python 3.10以上を使用する。
+
+```sh
+python experiments/third-report/recount.py
+```
+
 ## 第2回研究報告の再集計
 
 [順位の持続](second-report/rank.md) ／ [供給と不足](second-report/access.md) ／ [正解と引用](second-report/evidence.md)
