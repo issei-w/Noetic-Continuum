@@ -26,6 +26,7 @@ What should we record so that people and AI can revisit earlier decisions? This 
 
 | 読みたいこと | 内容 |
 | --- | --- |
+| [研究一覧](research/catalog.md) | 基礎理論と実験データを含む七つの研究項目 |
 | [半年の研究経過](research/README.md) | 文書の差分から、意味の同一性、判断の継承へ |
 | [一問で解釈を分ける](examples/README.md) | 架空の告知を読み、判断を保留する場合まで考える |
 | [三つの予備試験](experiments/README.md) | 正しい根拠を選ぶ、過去の判断を復元する、新しい証拠を扱う |

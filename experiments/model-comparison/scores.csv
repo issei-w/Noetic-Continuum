@@ -1,0 +1,12 @@
+study,metric,condition,strata_correct,terra_correct,retrieved,total_possible
+synthetic_6,points,source_only,11,12,,12
+synthetic_6,points,source_plus_index,11,12,,12
+autosar_version_5,points,question_only,0,0,,10
+autosar_version_5,points,selected_pages,9,9,,10
+autosar_version_5,points,selected_pages_plus_graph,10,10,,10
+autosar_cross_12,points,full_text,22,22,,24
+autosar_cross_12,points,graph_assisted,24,24,,24
+autosar_cross_12,required_pages,full_text,,,31,33
+autosar_cross_12,required_pages,graph_assisted,,,33,33
+autosar_cross_12,questions_with_all_required_pages,full_text,,,11,12
+autosar_cross_12,questions_with_all_required_pages,graph_assisted,,,12,12
