@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 416" width="920" height="416" role="img" aria-labelledby="title desc">
+<title id="title">選択肢が正しかった回答の内訳</title>
+<desc id="desc">1マスは1回答。左から分類ごとに並べ替えた。事後診断の2問は含めていない。</desc>
+<rect width="920" height="416" rx="14" fill="#f5f8fa"/>
+<g font-family="'Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" fill="#16334b">
+<text x="38" y="49" font-size="25" font-weight="700" fill="#16334b" text-anchor="start">選択肢が正しかった回答の内訳</text>
+<text x="38" y="82" font-size="16" font-weight="400" fill="#415b70" text-anchor="start">1マスは1回答。左から分類ごとに並べ替えた。事後診断の2問は含めていない。</text>
+<rect x="38" y="114" width="16" height="16" fill="#007969"/>
+<text x="61" y="129" font-size="16" font-weight="400" fill="#16334b" text-anchor="start">引用基準も達成</text>
+<rect x="256" y="114" width="16" height="16" fill="#b8531b"/>
+<text x="279" y="129" font-size="16" font-weight="400" fill="#16334b" text-anchor="start">必要な資料が未提示</text>
+<rect x="474" y="114" width="16" height="16" fill="#265784"/>
+<text x="497" y="129" font-size="16" font-weight="400" fill="#16334b" text-anchor="start">提示済み・引用不足</text>
+<rect x="692" y="114" width="16" height="16" fill="#dce5eb"/>
+<text x="715" y="129" font-size="16" font-weight="400" fill="#16334b" text-anchor="start">選択肢が不正解等</text>
+<text x="38" y="195" font-size="18" font-weight="400" fill="#16334b" text-anchor="start">初回　通常検索</text>
+<rect x="247" y="175" width="42" height="26" fill="#007969"/>
+<rect x="297" y="175" width="42" height="26" fill="#007969"/>
+<rect x="347" y="175" width="42" height="26" fill="#007969"/>
+<rect x="397" y="175" width="42" height="26" fill="#b8531b"/>
+<rect x="447" y="175" width="42" height="26" fill="#b8531b"/>
+<rect x="497" y="175" width="42" height="26" fill="#b8531b"/>
+<rect x="547" y="175" width="42" height="26" fill="#b8531b"/>
+<rect x="597" y="175" width="42" height="26" fill="#b8531b"/>
+<rect x="647" y="175" width="42" height="26" fill="#dce5eb"/>
+<rect x="697" y="175" width="42" height="26" fill="#dce5eb"/>
+<text x="875" y="195" font-size="17" font-weight="600" fill="#16334b" text-anchor="end">正答 8 / 10</text>
+<text x="38" y="250" font-size="18" font-weight="400" fill="#16334b" text-anchor="start">初回　関係併用</text>
+<rect x="247" y="230" width="42" height="26" fill="#007969"/>
+<rect x="297" y="230" width="42" height="26" fill="#007969"/>
+<rect x="347" y="230" width="42" height="26" fill="#007969"/>
+<rect x="397" y="230" width="42" height="26" fill="#007969"/>
+<rect x="447" y="230" width="42" height="26" fill="#b8531b"/>
+<rect x="497" y="230" width="42" height="26" fill="#b8531b"/>
+<rect x="547" y="230" width="42" height="26" fill="#b8531b"/>
+<rect x="597" y="230" width="42" height="26" fill="#265784"/>
+<rect x="647" y="230" width="42" height="26" fill="#dce5eb"/>
+<rect x="697" y="230" width="42" height="26" fill="#dce5eb"/>
+<text x="875" y="250" font-size="17" font-weight="600" fill="#16334b" text-anchor="end">正答 8 / 10</text>
+<text x="38" y="305" font-size="18" font-weight="400" fill="#16334b" text-anchor="start">追加　通常検索</text>
+<rect x="247" y="285" width="42" height="26" fill="#007969"/>
+<rect x="297" y="285" width="42" height="26" fill="#b8531b"/>
+<rect x="347" y="285" width="42" height="26" fill="#b8531b"/>
+<rect x="397" y="285" width="42" height="26" fill="#b8531b"/>
+<rect x="447" y="285" width="42" height="26" fill="#265784"/>
+<rect x="497" y="285" width="42" height="26" fill="#dce5eb"/>
+<text x="875" y="305" font-size="17" font-weight="600" fill="#16334b" text-anchor="end">正答 5 / 6</text>
+<text x="38" y="360" font-size="18" font-weight="400" fill="#16334b" text-anchor="start">追加　関係併用</text>
+<rect x="247" y="340" width="42" height="26" fill="#007969"/>
+<rect x="297" y="340" width="42" height="26" fill="#b8531b"/>
+<rect x="347" y="340" width="42" height="26" fill="#b8531b"/>
+<rect x="397" y="340" width="42" height="26" fill="#b8531b"/>
+<rect x="447" y="340" width="42" height="26" fill="#265784"/>
+<rect x="497" y="340" width="42" height="26" fill="#dce5eb"/>
+<text x="875" y="360" font-size="17" font-weight="600" fill="#16334b" text-anchor="end">正答 5 / 6</text>
+<text x="38" y="393" font-size="16" font-weight="400" fill="#16334b" text-anchor="start">「選択肢が不正解等」には、保留と指定形式から外れた回答を含む。</text>
+</g>
+</svg>

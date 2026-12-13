@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 456" width="920" height="456" role="img" aria-labelledby="title desc">
+<title id="title">第50ラウンドの備蓄順位はどこまで残るか</title>
+<desc id="desc">供給回復なし・均等化なし　｜　各時点で24個体の順位相関を求め、30シードで平均</desc>
+<rect width="920" height="456" rx="14" fill="#f5f8fa"/>
+<g font-family="'Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" fill="#16334b">
+<text x="38" y="49" font-size="25" font-weight="700" fill="#16334b" text-anchor="start">第50ラウンドの備蓄順位はどこまで残るか</text>
+<text x="38" y="82" font-size="16" font-weight="400" fill="#415b70" text-anchor="start">供給回復なし・均等化なし　｜　各時点で24個体の順位相関を求め、30シードで平均</text>
+<line x1="94" y1="372" x2="864" y2="372" stroke="#ccdbe2" stroke-width="1"/>
+<text x="77" y="378" font-size="16" font-weight="400" fill="#16334b" text-anchor="end">-0.2</text>
+<line x1="94" y1="302" x2="864" y2="302" stroke="#7c919e" stroke-width="2"/>
+<text x="77" y="308" font-size="16" font-weight="400" fill="#16334b" text-anchor="end">0.0</text>
+<line x1="94" y1="232" x2="864" y2="232" stroke="#ccdbe2" stroke-width="1"/>
+<text x="77" y="238" font-size="16" font-weight="400" fill="#16334b" text-anchor="end">0.2</text>
+<line x1="94" y1="161" x2="864" y2="161" stroke="#ccdbe2" stroke-width="1"/>
+<text x="77" y="167" font-size="16" font-weight="400" fill="#16334b" text-anchor="end">0.4</text>
+<text x="109" y="402" font-size="16" font-weight="400" fill="#16334b" text-anchor="middle">1</text>
+<text x="171" y="402" font-size="16" font-weight="400" fill="#16334b" text-anchor="middle">5</text>
+<text x="248" y="402" font-size="16" font-weight="400" fill="#16334b" text-anchor="middle">10</text>
+<text x="402" y="402" font-size="16" font-weight="400" fill="#16334b" text-anchor="middle">20</text>
+<text x="556" y="402" font-size="16" font-weight="400" fill="#16334b" text-anchor="middle">30</text>
+<text x="710" y="402" font-size="16" font-weight="400" fill="#16334b" text-anchor="middle">40</text>
+<text x="864" y="402" font-size="16" font-weight="400" fill="#16334b" text-anchor="middle">50</text>
+
+<polyline points="109,133 125,189 140,212 156,224 171,258 186,271 202,260 217,291 233,308 248,330 263,336 279,310 294,302 310,300 325,314 340,300 356,302 371,336 387,325 402,300 417,328 433,314 448,310 464,306 479,305 494,296 510,302 525,317 541,304 556,293 571,296 587,305 602,301 618,302 633,301 648,286 664,272 679,277 695,272 710,288 725,305 741,281 756,286 772,293 787,298 802,294 818,286 833,289 849,285 864,274" fill="none" stroke="#007969" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="109" cy="133" r="5" fill="#007969"/>
+<text x="118" y="121" font-size="17" font-weight="700" fill="#007969" text-anchor="start">0.482</text>
+<circle cx="171" cy="258" r="5" fill="#007969"/>
+<text x="180" y="246" font-size="17" font-weight="700" fill="#007969" text-anchor="start">0.126</text>
+<circle cx="248" cy="330" r="5" fill="#007969"/>
+<text x="257" y="357" font-size="17" font-weight="700" fill="#007969" text-anchor="start">-0.080</text>
+<circle cx="864" cy="274" r="5" fill="#007969"/>
+<text x="864" y="262" font-size="17" font-weight="700" fill="#007969" text-anchor="end">0.079</text>
+<text x="480" y="432" font-size="16" font-weight="400" fill="#16334b" text-anchor="middle">第50ラウンドからの経過ラウンド</text>
+</g>
+</svg>

@@ -4,6 +4,18 @@
 
 What should we record so that people and AI can revisit earlier decisions? This independent study explores how two people can agree on an answer yet understand a rule differently. The first report presents a [thought experiment](examples/README.md) and [three pilot studies](experiments/README.md) on evidence, reasoning and revision. The full text is in Japanese.
 
+## 第2回研究報告　同じ数字から、何が分かるか
+
+備蓄の偏りが大きければ、同じ個体が上位に残るのか。全員分の財があれば、全員に届くのか。そしてAIが「30組中30組で仮説を支持」と答えたとき、どの実験を見ていたのか。
+
+| 研究ノート | どこを確かめるか |
+| --- | --- |
+| [1　備蓄の偏りと順位の持続](experiments/second-report/rank.md) | 第50ラウンドから1〜50ラウンド後まで、同じ24個体を追う |
+| [2　供給に余裕があっても不足が起きる理由](experiments/second-report/access.md) | 採取する財と交換相手を別々に変えた240試行を比べる |
+| [3　正解したAIは、どの実験を引用したか](experiments/second-report/evidence.md) | 必要な資料が届いたか、届いた資料を引用できたかを分ける |
+
+2026年12月。第1回と共通の実験記録を掘り下げた。各ノートに図、データ、再集計方法を掲載した。
+
 ## What Carries Over?
 
 **何を残せば、次に考える人やAIは、前の判断をどこで疑い、何を確かめ直せばよいかに気づけるのか。**

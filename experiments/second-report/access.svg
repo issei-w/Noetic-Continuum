@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 394" width="920" height="394" role="img" aria-labelledby="title desc">
+<title id="title">供給が同じでも、必要な財の不足率は変わる</title>
+<desc id="desc">不足率（%）　｜　各条件 72,000 個体・ラウンド　｜　棒の長さは両列とも 0〜70%</desc>
+<rect width="920" height="394" rx="14" fill="#f5f8fa"/>
+<g font-family="'Yu Gothic','Hiragino Sans','Noto Sans CJK JP',sans-serif" fill="#16334b">
+<text x="38" y="49" font-size="25" font-weight="700" fill="#16334b" text-anchor="start">供給が同じでも、必要な財の不足率は変わる</text>
+<text x="38" y="82" font-size="16" font-weight="400" fill="#415b70" text-anchor="start">不足率（%）　｜　各条件 72,000 個体・ラウンド　｜　棒の長さは両列とも 0〜70%</text>
+<text x="210" y="129" font-size="18" font-weight="700" fill="#265784" text-anchor="start">各財の平均供給 14</text>
+<line x1="210" y1="146" x2="210" y2="353" stroke="#d2dde4" stroke-width="1"/>
+<text x="39" y="179" font-size="17" font-weight="400" fill="#16334b" text-anchor="start">固定 × ペア内</text>
+<rect x="210" y="164" width="236" height="18" fill="#e2ebef"/>
+<rect x="210" y="164" width="230.709" height="18" fill="#265784"/>
+<text x="458" y="180" font-size="16" font-weight="600" fill="#16334b" text-anchor="start">68.431%</text>
+<text x="39" y="230" font-size="17" font-weight="400" fill="#16334b" text-anchor="start">固定 × 全体</text>
+<rect x="210" y="215" width="236" height="18" fill="#e2ebef"/>
+<rect x="210" y="215" width="187.789" height="18" fill="#265784"/>
+<text x="458" y="231" font-size="16" font-weight="600" fill="#16334b" text-anchor="start">55.700%</text>
+<text x="39" y="281" font-size="17" font-weight="400" fill="#16334b" text-anchor="start">切替可 × ペア内</text>
+<rect x="210" y="266" width="236" height="18" fill="#e2ebef"/>
+<rect x="210" y="266" width="203.452" height="18" fill="#265784"/>
+<text x="458" y="282" font-size="16" font-weight="600" fill="#16334b" text-anchor="start">60.346%</text>
+<text x="39" y="332" font-size="17" font-weight="400" fill="#16334b" text-anchor="start">切替可 × 全体</text>
+<rect x="210" y="317" width="236" height="18" fill="#e2ebef"/>
+<rect x="210" y="317" width="187.189" height="18" fill="#265784"/>
+<text x="458" y="333" font-size="16" font-weight="600" fill="#16334b" text-anchor="start">55.522%</text>
+<text x="552" y="129" font-size="18" font-weight="700" fill="#007969" text-anchor="start">各財の平均供給 36</text>
+<line x1="552" y1="146" x2="552" y2="353" stroke="#d2dde4" stroke-width="1"/>
+<rect x="552" y="164" width="236" height="18" fill="#e2ebef"/>
+<rect x="552" y="164" width="154.280" height="18" fill="#007969"/>
+<text x="800" y="180" font-size="16" font-weight="600" fill="#16334b" text-anchor="start">45.761%</text>
+<rect x="552" y="215" width="236" height="18" fill="#e2ebef"/>
+<rect x="552" y="215" width="0.037" height="18" fill="#007969"/>
+<text x="800" y="231" font-size="16" font-weight="600" fill="#16334b" text-anchor="start">0.011%</text>
+<rect x="552" y="266" width="236" height="18" fill="#e2ebef"/>
+<rect x="552" y="266" width="0.052" height="18" fill="#007969"/>
+<text x="800" y="282" font-size="16" font-weight="600" fill="#16334b" text-anchor="start">0.015%</text>
+<rect x="552" y="317" width="236" height="18" fill="#e2ebef"/>
+<rect x="552" y="317" width="0.052" height="18" fill="#007969"/>
+<text x="800" y="333" font-size="16" font-weight="600" fill="#16334b" text-anchor="start">0.015%</text>
+</g>
+</svg>

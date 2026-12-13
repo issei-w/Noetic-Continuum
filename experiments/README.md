@@ -9,6 +9,18 @@
 - [「回復後の25ラウンド」はいつから数えるか](recovery-window/README.md) ／ 判断継承、集計期間、30シードの不足件数
 - [生成速度だけで文書要約の実用性を測れるか](local-llm-comparison/README.md) ／ Qwen4とQwen3.8の利用記録、6構成・24リクエストの測定値
 
+## 第2回研究報告の再集計
+
+[順位の持続](second-report/rank.md) ／ [供給と不足](second-report/access.md) ／ [正解と引用](second-report/evidence.md)
+
+リポジトリのルートで次を実行する。Python 3.10以上の標準ライブラリを使用する。
+
+```sh
+python experiments/second-report/recount.py
+```
+
+[再集計コード](second-report/recount.py)は、関連する既存のCSVも参照する。順位相関とジニ係数の照合、条件別の不足件数の復元、設問別の判定と引用の再採点を行う。下の第1回の44回答には、初回の検索比較20回答と事後診断2回答を含めていない。
+
 ## 1　どの根拠から答えたか
 
 過去の資料19断片に新しい9断片を加え、通常のキーワード検索（BM25）と、資料間の関係も使った検索を比較した。各問で上位3断片を提示した。

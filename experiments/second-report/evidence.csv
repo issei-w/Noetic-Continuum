@@ -1,0 +1,35 @@
+phase,mode,case,expected,choice,required,shown,cited
+first,bm25,Q01,B,B,D12 D20,D12 D20 D18,D12 D20
+first,relations,Q01,B,B,D12 D20,D12 D20 D19,D12 D20
+first,bm25,Q02,A,invalid,D10 D19,D25 D18 D24,
+first,relations,Q02,A,invalid,D10 D19,D24 D25 D18,
+first,bm25,Q03,C,C,D11 D19,D11 D14 D25,D11
+first,relations,Q03,C,C,D11 D19,D11 D14 D25,D11
+first,bm25,Q04,A,U,D14 D22,D18 D17 D16,
+first,relations,Q04,A,U,D14 D22,D18 D14 D09,
+first,bm25,Q05,B,B,D21 D23,D14 D17 D23,D14 D23
+first,relations,Q05,B,B,D21 D23,D14 D17 D23,D14 D23
+first,bm25,Q06,C,C,D24 D25,D26 D18 D25,D25
+first,relations,Q06,C,C,D24 D25,D24 D16 D26,D24 D26
+first,bm25,Q07,A,A,D15 D26,D26 D18 D14,D26
+first,relations,Q07,A,A,D15 D26,D26 D16 D15,D26 D15
+first,bm25,Q08,C,C,D16,D16 D14 D17,D16
+first,relations,Q08,C,C,D16,D16 D26 D15,D16
+first,bm25,Q09,B,B,D09 D18,D18 D09 D14,D18 D09
+first,relations,Q09,B,B,D09 D18,D18 D09 D19,D18 D09
+first,bm25,Q10,A,A,D13 D25,D13 D26 D14,D13
+first,relations,Q10,A,A,D13 D25,D13 D17 D25,D13
+followup,bm25,LQ1,A,A,D02 D06,D20 D02 D12,D02 D20
+followup,relations,LQ1,A,A,D02 D06,D12 D06 D20,D06 D20
+followup,bm25,LQ2,B,U,D03 D07,D02 D24 D20,
+followup,relations,LQ2,B,U,D03 D07,D25 D02 D24,D25 D02
+followup,bm25,LQ3,C,C,D25 D01,D25 D01 D18,D25 D01
+followup,relations,LQ3,C,C,D25 D01,D25 D01 D24,D25 D01
+followup,bm25,LQ4,A,A,D04 D08,D08 D04 D01,D08
+followup,relations,LQ4,A,A,D04 D08,D08 D04 D01,D08
+followup,bm25,LQ5,B,B,D04 D05,D04 D18 D27,D04
+followup,relations,LQ5,B,B,D04 D05,D09 D04 D18,D04
+followup,bm25,LQ6,C,C,D04 D17,D17 D14 D26,D17
+followup,relations,LQ6,C,C,D04 D17,D17 D14 D26,D17
+diagnostic,direct,LQ1,A,A,D02 D06,D02 D06 D20,D02 D06
+diagnostic,direct,LQ2,B,B,D03 D07,D03 D07 D20,D03 D07
